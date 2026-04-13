@@ -1,0 +1,6 @@
+export const ENV = {
+  BASE_URL: "https://opensource-demo.orangehrmlive.com",
+  VALID_USERNAME: "Admin",
+  VALID_PASSWORD: "admin123",
+  TIMEOUT: 30000,
+};

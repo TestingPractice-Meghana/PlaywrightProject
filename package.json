@@ -1,0 +1,22 @@
+{
+  "name": "orangehrm-playwright-cucumber",
+  "version": "1.0.0",
+  "description": "OrangeHRM Playwright + Cucumber BDD framework with POM",
+  "scripts": {
+    "test": "cucumber-js --profile default",
+    "test:login": "cucumber-js --profile login",
+    "test:dashboard": "cucumber-js --profile dashboard",
+    "test:employee": "cucumber-js --profile employee",
+    "report": "node reports/generate-report.js"
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "@cucumber/cucumber": "^10.3.1",
+    "@playwright/test": "^1.43.0",
+    "playwright": "^1.43.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.4.5",
+    "multiple-cucumber-html-reporter": "^3.6.0",
+    "@types/node": "^20.12.7"
+  }
+}
